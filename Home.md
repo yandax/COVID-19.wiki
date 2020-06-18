@@ -5,3 +5,5 @@ Day 1 Notes: https://github.com/yandax/COVID-19/wiki/Day-1-(June-15,-2020)
 Day 2 Notes: https://github.com/yandax/COVID-19/wiki/Day-2-(June-16,-2020)
 
 Day 3 Notes: https://github.com/yandax/COVID-19/wiki/Day-3-(June-17,-2020)
+
+Day 4 Notes: https://github.com/yandax/COVID-19/wiki/Day-4-(June-18,-2020)
